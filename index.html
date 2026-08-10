@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sustainable Food Practices</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5fff5;
+color:#333;
+}
+
+/* NAVIGATION */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(255,255,255,.2);
+backdrop-filter:blur(12px);
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+z-index:999;
+}
+
+nav h2{
+color:#0c7a43;
+}
+
+nav ul{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:#1d1d1d;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#0c7a43;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1500&q=80");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+margin-bottom:35px;
+}
+
+.btn{
+display:inline-block;
+padding:16px 38px;
+background:#34c759;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.4s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+/* SECTION */
+
+section{
+padding:90px 10%;
+}
+
+.title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.title h2{
+font-size:40px;
+color:#0c7a43;
+margin-bottom:10px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#0c7a43;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:1.8;
+}
+
+/* STATS */
+
+.stats{
+background:linear-gradient(135deg,#2ecc71,#1abc9c);
+color:white;
+}
+
+.stat-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+text-align:center;
+}
+
+.stat h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+/* TIPS */
+
+.tip{
+display:flex;
+align-items:center;
+gap:30px;
+margin-bottom:40px;
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.icon{
+font-size:60px;
+}
+
+/* FOOTER */
+
+footer{
+background:#0c7a43;
+color:white;
+text-align:center;
+padding:35px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:42px;
+}
+
+.hero-content p{
+font-size:18px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+.tip{
+flex-direction:column;
+text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+<h2>🌿 EcoFood</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#benefits">Benefits</a></li>
+<li><a href="#tips">Tips</a></li>
+<li><a href="#stats">Impact</a></li>
+</ul>
+
+</nav>
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>Sustainable Food Practices</h1>
+
+<p>
+Making healthier choices for ourselves while protecting our planet.
+Every meal can make a positive impact.
+</p>
+
+<a href="#about" class="btn">Learn More</a>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<div class="title">
+<h2>Why Sustainable Food Matters</h2>
+<p>Simple actions today create a greener tomorrow.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>🌱 Reduce Food Waste</h3>
+<p>
+Plan meals, store food properly, and use leftovers creatively.
+Reducing waste saves money while protecting natural resources.
+</p>
+</div>
+
+<div class="card">
+<h3>🥕 Eat Local</h3>
+<p>
+Buying locally grown fruits and vegetables supports farmers,
+reduces transportation pollution, and keeps food fresher.
+</p>
+</div>
+
+<div class="card">
+<h3>♻ Sustainable Packaging</h3>
+<p>
+Choose reusable containers and products with minimal packaging
+to reduce plastic pollution.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="benefits">
+
+<div class="title">
+<h2>Benefits</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>💚 Better Health</h3>
+<p>
+Fresh fruits, vegetables, and whole grains provide essential nutrients
+for a healthier lifestyle.
+</p>
+</div>
+
+<div class="card">
+<h3>🌎 Protect Nature</h3>
+<p>
+Sustainable agriculture conserves water, soil, forests,
+and biodiversity.
+</p>
+</div>
+
+<div class="card">
+<h3>👨‍🌾 Support Farmers</h3>
+<p>
+Buying responsibly sourced food helps local communities
+and promotes fair farming practices.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats" id="stats">
+
+<div class="title">
+<h2 style="color:white;">Positive Impact</h2>
+</div>
+
+<div class="stat-grid">
+
+<div class="stat">
+<h1>30%</h1>
+<p>Food can be saved by reducing household waste.</p>
+</div>
+
+<div class="stat">
+<h1>50%</h1>
+<p>Less plastic pollution using reusable containers.</p>
+</div>
+
+<div class="stat">
+<h1>100%</h1>
+<p>Every person can contribute to sustainability.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="tips">
+
+<div class="title">
+<h2>Simple Sustainable Tips</h2>
+</div>
+
+<div class="tip">
+<div class="icon">🥦</div>
+<div>
+<h3>Eat More Plant-Based Meals</h3>
+<p>
+Adding more vegetables, legumes, and fruits to your diet helps lower
+your environmental footprint.
+</p>
+</div>
+</div>
+
+<div class="tip">
+<div class="icon">🛍</div>
+<div>
+<h3>Bring Reusable Bags</h3>
+<p>
+Reduce single-use plastics by carrying reusable shopping bags and
+containers.
+</p>
+</div>
+</div>
+
+<div class="tip">
+<div class="icon">🍽</div>
+<div>
+<h3>Serve Only What You Need</h3>
+<p>
+Avoid wasting food by taking appropriate portions and saving leftovers.
+</p>
+</div>
+</div>
+
+</section>
+
+<footer>
+
+<h2>Together We Can Build a Sustainable Future 🌍</h2>
+
+<p>
+Practice responsible food choices today for a healthier tomorrow.
+</p>
+
+</footer>
+
+</body>
+</html>
